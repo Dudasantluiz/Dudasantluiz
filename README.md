@@ -11,7 +11,7 @@
 - **Defesa:** Splunk,Wazuh,Wireshark,pfsense,Suricata.
 - **Linguagens:** Python e SQL.
 
-## 📈 Evolução e Certificações
+## 📈 Cursos
 - Cyberops  - CISCO 
 - CCNA - CISCO
 - Suporte de TI da GOOGLE
