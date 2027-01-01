@@ -14,7 +14,8 @@
 ## 📈 Cursos
 - Cyberops  - CISCO 
 - CCNA - CISCO
-- Suporte de TI da GOOGLE
+- Google Suporte de TI - Coursera
+- Google Cibersecurity - Coursera
 - Analista SOC Letsdefend
 - NSE 1, 2, 3 Fortinet
 
