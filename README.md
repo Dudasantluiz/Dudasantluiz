@@ -1,6 +1,6 @@
 ## # Olá, eu sou a Luiz! 👋
 
-🛡️  Estágiário de redes VoIP| Analista de Cibersegurança | SOC | Cisco | Fortinet | AWS | Python | 
+🛡️  Estágiário de Redes VoIP| Analista de Cibersegurança | SOC | Cisco | Fortinet | AWS | Python | 
 
 ## 🚀 Projetos em Destaque
 - [LAB-Wazuh-W10] https://github.com/Dudasantluiz/LAB-WAZUH-W10-Sysmon-Kali
