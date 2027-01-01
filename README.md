@@ -1,6 +1,6 @@
 ## # Olá, eu sou a Luiz! 👋
 
-🛡️  Estágiário de Redes VoIP | SOC | NOC | Suporte | Infra| AWS
+🛡️  Estagiário de Redes VoIP | SOC | NOC | Suporte | Infra | AWS
 
 ## 🚀 Projetos em Destaque
 - [LAB-Wazuh-W10] https://github.com/Dudasantluiz/LAB-WAZUH-W10-Sysmon-Kali
